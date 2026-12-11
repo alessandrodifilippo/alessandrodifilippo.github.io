@@ -1,11 +1,9 @@
-/* Move .more-info text up and center it */
-.more-info {
-  text-align: center;
-  margin-top: -10px; /* adjust to move higher */
+// Personal style tweaks, loaded last in assets/css/main.scss so they win over the theme.
+// Keeping them here (instead of editing theme files) makes theme updates easier.
 
-  div {
-    font-family: 'Roboto', sans-serif;
-    font-weight: 300;
-    font-size: 1.1rem;
-  }
+// Profile caption under the photo on the about page ("sunny munich")
+.profile .more-info {
+  margin-top: -5px; // moves the text slightly higher (theme default: 5px)
+  font-family: inherit; // same font as the page (theme default: monospace)
+  text-align: center;
 }
