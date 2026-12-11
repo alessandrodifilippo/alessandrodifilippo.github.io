@@ -7,7 +7,6 @@ nav: true
 nav_order: 2
 ---
 
-
 ### working papers
 
 _working on it_
@@ -15,8 +14,8 @@ _working on it_
 <!--
 ### published papers
 
-##### **Title of the Paper** — 2024  
-**Authors:** **First Author, Second Author, Third Author**  
+##### **Title of the Paper** — 2024
+**Authors:** **First Author, Second Author, Third Author**<br>
 **Links:** **[PDF](https://example.com/pdf)** · **[arXiv](https://arxiv.org/abs/xxxx.xxxxx)** · **[Code](https://github.com/username/repo)**
 
 <details>
@@ -32,8 +31,8 @@ without breaking the layout.
 
 ---
 
-#### **Another Paper Title** — **2023**  
-**Authors:** **Author A, Author B**  
+#### **Another Paper Title** — **2023**
+**Authors:** **Author A, Author B**<br>
 **Links:** **[DOI](https://doi.org/xxxxx)** · **[Project Page](https://example.com)**
 
 <details>
