@@ -25,28 +25,28 @@ ninja.data = [{
           },
         },{
         id: 'social-cv',
-        title: 'CV',
+        title: 'Cv',
         section: 'Socials',
         handler: () => {
           window.open("/assets/pdf/Curriculum%20ADF.pdf", "_blank");
         },
       },{
-        id: 'social-email',
-        title: 'email',
+        id: 'social-mail',
+        title: 'Mail',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%64%69%66%69%6C%69%70%70%6F@%69%66%6F.%64%65", "_blank");
+          window.open("mailto:difilippo@ifo.de", "_blank");
         },
       },{
         id: 'social-linkedin',
-        title: 'LinkedIn',
+        title: 'Linkedin',
         section: 'Socials',
         handler: () => {
           window.open("https://www.linkedin.com/in/alessandrodifilippo", "_blank");
         },
       },{
-        id: 'social-custom_social',
-        title: 'Custom_social',
+        id: 'social-lichess',
+        title: 'Lichess',
         section: 'Socials',
         handler: () => {
           window.open("https://lichess.org/@/nonsonopippo", "_blank");
