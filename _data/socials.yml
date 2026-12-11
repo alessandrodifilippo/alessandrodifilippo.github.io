@@ -1,15 +1,31 @@
-# this file contains the social media links and usernames of the author
-# the socials will be displayed in the order they are defined here
-# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-cv_pdf: /assets/pdf/Curriculum ADF.pdf # path to your CV PDF file
-email: difilippo@ifo.de # your email address
-#inspirehep_id: 1010907 # Inspire HEP author ID
-#rss_icon: true # comment this line to hide the RSS icon
-#scholar_userid: qc6CJjYAAAAJ # your Google Scholar ID
-# wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
-# whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
-linkedin_username: alessandrodifilippo # your LinkedIn user name
-custom_social: # can be any name here other than the ones already defined in the jekyll-socials plugin
-  logo: https://raw.githubusercontent.com/alessandrodifilippo/alessandrodifilippo.github.io/refs/heads/main/assets/img/Lichess_logo_2019.png # can be png, svg, jpg
-  title: lichess
+# Social icons shown at the bottom of the about page, in this order.
+# Plugin docs: https://github.com/george-gca/jekyll-socials
+#
+# All entries use the plugin's "custom" format (logo + title + url), so the
+# hover text is exactly the `title` below. The built-in shortcuts (e.g.
+# `linkedin_username: ...`) would show the setting's name instead, like
+# "Linkedin username". Entry names (cv, mail, ...) are free labels, as long
+# as they are not one of the plugin's built-in names.
+#
+# `logo` is either an icon class (Font Awesome: https://fontawesome.com/icons,
+# Academicons: https://jpswalsh.github.io/academicons/) or an image URL.
+
+cv:
+  logo: ai ai-cv
+  title: CV
+  url: /assets/pdf/Curriculum%20ADF.pdf
+
+mail:
+  logo: fa-solid fa-envelope
+  title: Email
+  url: mailto:difilippo@ifo.de
+
+linkedin:
+  logo: fa-brands fa-linkedin
+  title: LinkedIn
+  url: https://www.linkedin.com/in/alessandrodifilippo
+
+lichess:
+  logo: https://raw.githubusercontent.com/alessandrodifilippo/alessandrodifilippo.github.io/refs/heads/main/assets/img/Lichess_logo_2019.png
+  title: Lichess
   url: https://lichess.org/@/nonsonopippo
